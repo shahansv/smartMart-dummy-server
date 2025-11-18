@@ -1,0 +1,362 @@
+{
+  "inventory": [
+    {
+      "productName": "IPhone 17 Pro Max",
+      "productBrand": "Apple",
+      "productPrice": "169900",
+      "productQuantity": 54,
+      "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/118/Apple-iphone-17-pro-cosmic-orange-256gb-Front-Back-View.png.png",
+      "id": "f1b0"
+    },
+    {
+      "id": "f3ec",
+      "productName": "Sony WH-1000XM5",
+      "productBrand": "Sony",
+      "productPrice": "31990",
+      "productQuantity": 58,
+      "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/92/61_btxzpfDL._SX522_-removebg-preview.png"
+    },
+    {
+      "productName": "iPad Pro",
+      "productBrand": "Apple",
+      "productPrice": "169900",
+      "productQuantity": 3,
+      "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/121/ipad_pro_13-in_m5_cellular_space_black_pdp_image_position_1__en-in_1__5-removebg-preview.png.png",
+      "id": "532a"
+    },
+    {
+      "id": "633e",
+      "productName": "MacBook Air Apple M4",
+      "productBrand": "Apple",
+      "productPrice": "117990",
+      "productQuantity": "35",
+      "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/110/71sKGiKAu1L._SL1500_-removebg-preview.png.png"
+    },
+    {
+      "id": "7f23",
+      "productName": "Galaxy S25 Ultra 5G",
+      "productBrand": "Samsung",
+      "productPrice": "141999",
+      "productQuantity": "49",
+      "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/107/61-g46cjguL._SL1500_-removebg-preview_0f26-5p.png.png"
+    },
+    {
+      "productName": "Zenbook S16 OLED",
+      "productBrand": "Asus",
+      "productPrice": "141990",
+      "productQuantity": 22,
+      "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/113/71ueiAj0ZfL._SL1500_-removebg-preview.png.png",
+      "id": "246b"
+    },
+    {
+      "productName": "MX Keys Combo Wireless Keyboard ",
+      "productBrand": "Logitech",
+      "productPrice": "17999",
+      "productQuantity": 23,
+      "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/107/61_403-rNoL._SL1500_-removebg-preview.png.png",
+      "id": "58f8"
+    }
+  ],
+  "invoice": [
+    {
+      "id": "76ac",
+      "product": [
+        {
+          "productName": "Samsung Galaxy S25 FE 5G",
+          "productBrand": "Samsung",
+          "productPrice": "59999",
+          "productQuantity": 34,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/119/s25_fe_navy_1_-removebg-preview.png",
+          "id": "6308"
+        },
+        {
+          "id": "f3ec",
+          "productName": "Sony WH-1000XM5",
+          "productBrand": "Sony",
+          "productPrice": "31990",
+          "productQuantity": 69,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/92/61_btxzpfDL._SX522_-removebg-preview.png"
+        },
+        {
+          "id": "f3ec",
+          "productName": "Sony WH-1000XM5",
+          "productBrand": "Sony",
+          "productPrice": "31990",
+          "productQuantity": 68,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/92/61_btxzpfDL._SX522_-removebg-preview.png"
+        },
+        {
+          "productName": "iPad Pro 2025 | Wi-Fi + 5G | 13 Inch",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": 9,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/121/ipad_pro_13-in_m5_cellular_space_black_pdp_image_position_1__en-in_1__5-removebg-preview.png.png",
+          "id": "532a"
+        }
+      ]
+    },
+    {
+      "id": "b8d2",
+      "product": [
+        {
+          "id": "f3ec",
+          "productName": "Sony WH-1000XM5",
+          "productBrand": "Sony",
+          "productPrice": "31990",
+          "productQuantity": 67,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/92/61_btxzpfDL._SX522_-removebg-preview.png"
+        },
+        {
+          "id": "f3ec",
+          "productName": "Sony WH-1000XM5",
+          "productBrand": "Sony",
+          "productPrice": "31990",
+          "productQuantity": 66,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/92/61_btxzpfDL._SX522_-removebg-preview.png"
+        },
+        {
+          "productName": "iPad Pro 2025 | Wi-Fi + 5G | 13 Inch",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": 8,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/121/ipad_pro_13-in_m5_cellular_space_black_pdp_image_position_1__en-in_1__5-removebg-preview.png.png",
+          "id": "532a"
+        }
+      ]
+    },
+    {
+      "id": "44a0",
+      "product": [
+        {
+          "productName": "Samsung Galaxy S25 FE 5G",
+          "productBrand": "Samsung",
+          "productPrice": "59999",
+          "productQuantity": 33,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/119/s25_fe_navy_1_-removebg-preview.png",
+          "id": "6308"
+        }
+      ]
+    },
+    {
+      "id": "911a",
+      "product": [
+        {
+          "productName": "IPhone 17 Pro Max",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": "67",
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/118/Apple-iphone-17-pro-cosmic-orange-256gb-Front-Back-View.png.png",
+          "id": "f1b0"
+        },
+        {
+          "productName": "IPhone 17 Pro Max",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": 66,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/118/Apple-iphone-17-pro-cosmic-orange-256gb-Front-Back-View.png.png",
+          "id": "f1b0"
+        },
+        {
+          "productName": "IPhone 17 Pro Max",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": 65,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/118/Apple-iphone-17-pro-cosmic-orange-256gb-Front-Back-View.png.png",
+          "id": "f1b0"
+        },
+        {
+          "productName": "IPhone 17 Pro Max",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": 64,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/118/Apple-iphone-17-pro-cosmic-orange-256gb-Front-Back-View.png.png",
+          "id": "f1b0"
+        },
+        {
+          "productName": "IPhone 17 Pro Max",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": 63,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/118/Apple-iphone-17-pro-cosmic-orange-256gb-Front-Back-View.png.png",
+          "id": "f1b0"
+        }
+      ]
+    },
+    {
+      "id": "770d",
+      "product": [
+        {
+          "id": "f3ec",
+          "productName": "Sony WH-1000XM5",
+          "productBrand": "Sony",
+          "productPrice": "31990",
+          "productQuantity": 65,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/92/61_btxzpfDL._SX522_-removebg-preview.png"
+        }
+      ]
+    },
+    {
+      "id": "8aab",
+      "product": [
+        {
+          "id": "f3ec",
+          "productName": "Sony WH-1000XM5",
+          "productBrand": "Sony",
+          "productPrice": "31990",
+          "productQuantity": 64,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/92/61_btxzpfDL._SX522_-removebg-preview.png"
+        },
+        {
+          "productName": "iPad Pro 2025 | Wi-Fi + 5G | 13 Inch",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": 7,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/121/ipad_pro_13-in_m5_cellular_space_black_pdp_image_position_1__en-in_1__5-removebg-preview.png.png",
+          "id": "532a"
+        }
+      ]
+    },
+    {
+      "id": "512f",
+      "product": [
+        {
+          "productName": "Samsung Galaxy S25 FE 5G",
+          "productBrand": "Samsung",
+          "productPrice": "59999",
+          "productQuantity": 32,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/119/s25_fe_navy_1_-removebg-preview.png",
+          "id": "6308"
+        },
+        {
+          "id": "f3ec",
+          "productName": "Sony WH-1000XM5",
+          "productBrand": "Sony",
+          "productPrice": "31990",
+          "productQuantity": 63,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/92/61_btxzpfDL._SX522_-removebg-preview.png"
+        }
+      ]
+    },
+    {
+      "id": "47bd",
+      "product": [
+        {
+          "productName": "iPad Pro 2025 | Wi-Fi + 5G | 13 Inch",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": 6,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/121/ipad_pro_13-in_m5_cellular_space_black_pdp_image_position_1__en-in_1__5-removebg-preview.png.png",
+          "id": "532a"
+        },
+        {
+          "productName": "IPhone 17 Pro Max",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": 62,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/118/Apple-iphone-17-pro-cosmic-orange-256gb-Front-Back-View.png.png",
+          "id": "f1b0"
+        }
+      ]
+    },
+    {
+      "id": "df6a",
+      "product": [
+        {
+          "productName": "IPhone 17 Pro Max",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": 59,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/118/Apple-iphone-17-pro-cosmic-orange-256gb-Front-Back-View.png.png",
+          "id": "f1b0"
+        },
+        {
+          "productName": "Samsung Galaxy S25 FE 5G",
+          "productBrand": "Samsung",
+          "productPrice": "59999",
+          "productQuantity": 30,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/119/s25_fe_navy_1_-removebg-preview.png",
+          "id": "6308"
+        },
+        {
+          "id": "f3ec",
+          "productName": "Sony WH-1000XM5",
+          "productBrand": "Sony",
+          "productPrice": "31990",
+          "productQuantity": 61,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/92/61_btxzpfDL._SX522_-removebg-preview.png"
+        },
+        {
+          "productName": "iPad Pro 2025 | Wi-Fi + 5G | 13 Inch",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": 4,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/121/ipad_pro_13-in_m5_cellular_space_black_pdp_image_position_1__en-in_1__5-removebg-preview.png.png",
+          "id": "532a"
+        }
+      ]
+    },
+    {
+      "id": "975c",
+      "product": [
+        {
+          "productName": "IPhone 17 Pro Max",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": 58,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/118/Apple-iphone-17-pro-cosmic-orange-256gb-Front-Back-View.png.png",
+          "id": "f1b0"
+        }
+      ]
+    },
+    {
+      "id": "556f",
+      "product": [
+        {
+          "productName": "IPhone 17 Pro Max",
+          "productBrand": "Apple",
+          "productPrice": "169900",
+          "productQuantity": 56,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/118/Apple-iphone-17-pro-cosmic-orange-256gb-Front-Back-View.png.png",
+          "id": "f1b0"
+        },
+        {
+          "id": "f3ec",
+          "productName": "Sony WH-1000XM5",
+          "productBrand": "Sony",
+          "productPrice": "31990",
+          "productQuantity": 60,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/92/61_btxzpfDL._SX522_-removebg-preview.png"
+        }
+      ]
+    },
+    {
+      "id": "2c6e",
+      "product": [
+        {
+          "id": "f3ec",
+          "productName": "Sony WH-1000XM5",
+          "productBrand": "Sony",
+          "productPrice": "31990",
+          "productQuantity": 59,
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/92/61_btxzpfDL._SX522_-removebg-preview.png"
+        },
+        {
+          "productName": "MX Keys Combo Wireless Keyboard ",
+          "productBrand": "Logitech",
+          "productPrice": "17999",
+          "productQuantity": "24",
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/107/61_403-rNoL._SL1500_-removebg-preview.png.png",
+          "id": "58f8"
+        },
+        {
+          "productName": "Zenbook S16 OLED",
+          "productBrand": "Asus",
+          "productPrice": "141990",
+          "productQuantity": "23",
+          "productImageURL": "https://www.myg.in/images/thumbnails/600/600/detailed/113/71ueiAj0ZfL._SL1500_-removebg-preview.png.png",
+          "id": "246b"
+        }
+      ]
+    }
+  ]
+}
